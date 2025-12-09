@@ -1,5 +1,9 @@
 # akulaharjuna
 
+## 🎥 Demo Video (Loom)
+
+[Klik di sini untuk melihat video demo](https://www.loom.com/share/9df0ffc0100c4fa58a9e50051d2de023)
+
 This template should help get you started developing with Vue 3 in Vite.
 
 ## Recommended IDE Setup
